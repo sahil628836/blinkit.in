@@ -1,0 +1,518 @@
+@media(min-width:200px) and (max-width:575px){
+    header{
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        gap: 0px;
+        border: none;
+    }
+    
+    .navleft{
+        justify-content: space-between;
+    }
+    .navright{
+    display: none;
+    }
+    .logo{
+        display: none;
+    }
+    .nav-location{
+        padding: 10px;
+    }
+    
+    .location-second{
+    font-size: .81rem;
+    }
+    .hero-section img{
+    display: none;
+    }
+
+    .container{
+        display: none;
+    }
+
+    /*     Mobile-Hero-section     */
+
+    .heading{
+        margin-top: 120px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        padding: 16px 12px 12px 12px ;
+    }
+
+    .hero-section-inmoblieandtab{
+        max-width: 1024px;
+    }
+
+    .productboxcontainer{
+        flex-basis: 46%;
+        margin: 2%;
+        text-align: center;
+        font-size: .8rem;
+        font-weight: 500;
+    }
+    .productboxcontainer img{
+        width: 85%;
+    }
+    .productbox2ndrow{
+        flex-direction: column;
+        text-align: center;
+        padding: 0 8px 4px 8px;
+        font-size: .8rem;
+        font-weight: 500;
+    }
+    .productbox2ndrow img{
+        width: 90%;
+    }
+    
+    .hero-section-inmoblieandtab{
+        max-width: 1024px;
+        flex-wrap: wrap;
+    }
+    .categoryitem-in-mt{
+        flex-basis: 25%;
+        flex-direction: column;
+        text-align: center;
+        font-size: .8rem;
+        font-weight: 500;
+    }
+    .categoryitem-in-mt img{
+        width: 45%;
+    }
+    
+    .category-section {
+        display: none;
+    }
+
+    .producttopheading h2{
+        font-size:1.05rem ;
+        font-weight: 700;
+    }
+    .producttopheading a{
+        font-size:.81rem ;
+    }
+    .productrow h2{
+        font-size: 1.07rem;
+        font-weight: 700;
+    }
+    .productrow a{
+    font-weight: 500;
+    font-size: 1rem;
+    }
+
+    .Dairyproduct-container{
+    flex-wrap: wrap;
+    }
+    .productrow2nd{
+    flex-basis: 48%;
+    margin: 1%;
+    }
+    .productrow2nd img{
+    width: 90%;
+    }
+    .timer{
+    font-size: .5rem;
+    align-items: center;
+    gap: 3px;
+    }
+
+
+    /*    Shop by category    */
+
+
+    .categoryheading{
+        font-size: 1.05rem;
+        font-weight: 700;
+        padding: 16px 12px 12px 12px ;
+    }
+    .shopstore{
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 10px;
+        max-width: 575px;
+        padding: 12px;
+    }
+    .shopstore::-webkit-scrollbar{
+    display: none;
+    }
+    
+    .shopbystore{
+        border-radius: 12px;
+        flex-basis: 25%;
+        text-align: center;
+        font-size: .75rem;
+        font-weight: 500;
+    }
+    .toystore{
+        overflow: hidden;
+        width: 95px;
+        height: 72px;
+    }
+    .toystore img{
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+    .shopbystore div{
+        margin-top: 8px;
+    }
+
+    .footerbanner{
+        max-width: 576px;
+        padding-top: 30px;
+    }
+    .lastbanner{
+        width: 100%;
+    }
+    .lastbanner img{
+        width: 100%;
+    }
+    .laundrydetergent{
+        max-width: 576px;
+    }
+    .laundryproduct{
+        flex-basis: 25%;
+        text-align: center;
+        font-size: .75rem;
+        font-weight: 500;
+    }
+    .laundryproduct img{
+        width: 90%;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+    .text-laundry{
+        padding: 0 12px;
+    }
+
+    footer{
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    
+    .linksrow {
+        gap: 60px;
+        font-size: 14px;
+    }
+    .linksrow-2ndcolum {
+        gap: 60px;
+        font-size: 14px;
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 12px 24px;
+    }
+
+    .blink{
+        padding: 0;
+    }
+    .downloadapp{
+        flex-direction: column;
+    }
+    .downloadapp div{
+        display: flex;
+        gap: 10px;
+    }
+    .navfooterbottom{
+        flex-direction: column;
+        justify-content: center;
+    }
+    .navfooterend{
+        font-size: 14px;
+        padding-top: 30px;
+    }
+    .navfooter{
+        padding-bottom: 85px;
+        margin: 0px;
+        display: none;
+    }
+
+
+    /*    mobile-footer    */
+
+
+    .mobile-footer{
+        max-width: 576px;
+        padding-top: 22px;
+    }
+    .mobile-footer img{
+        width: 100%;
+    }
+    
+    .indiaslastminutes{
+        justify-content: space-between;
+        padding: 0 10px;
+        color: #666;
+        margin-bottom: 10px;
+        border-top: 1px solid rgb(238, 238, 238);
+    }
+    #toggle{
+        font-size: 1.3rem;
+        cursor: pointer;
+    }
+
+}
+
+/*    Tablet    */
+
+@media(min-width:576px) and (max-width:1024px){
+
+    header{
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        gap: 0px;
+        z-index:1 ;
+        border: none;
+    }
+    
+    .navleft{
+        justify-content: space-between;
+    }
+    .navright{
+    display: none;
+    }
+    .logo{
+        display: none;
+    }
+    .nav-location{
+        padding: 8px 5px 10px 5px;
+    }
+    .location-first{
+    font-size: 1.25rem;
+    }
+    .location-second{
+    font-size: .95rem;
+    padding-top: 3px;
+    }
+    .hero-section img{
+    display: none;
+    }
+
+    .container{
+        display: none;
+    }
+
+    /*     Tab-Hero-section     */
+
+    .heading{
+        margin-top: 120px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        padding: 16px 12px 12px 12px ;
+    }
+    .hero-section-inmoblieandtab{
+        max-width: 1024px;
+        flex-wrap: wrap;
+    }
+    .productboxcontainer{
+        flex-basis: 50%;
+        text-align: center;
+        font-size: .9rem;
+        font-weight: 500;
+        
+    }
+    .productboxcontainer img{
+        width: 40%;
+    }
+    .productbox2ndrow{
+        flex-direction: column;
+        text-align: center;
+        font-size: .9rem;
+        font-weight: 500;
+    }
+    .productbox2ndrow img{
+        width: 40%;
+    }
+    
+
+    .category-section {
+        max-width: 1024px;
+        justify-content: center;
+    }
+    .hero-section-inmoblieandtab{
+        max-width: 1024px;
+        flex-wrap: wrap;
+    }
+    .categoryitem-in-mt{
+        flex-basis: 25%;
+        flex-direction: column;
+        text-align: center;
+        font-size: .9rem;
+        font-weight: 500;
+    }
+    .categoryitem-in-mt img{
+        width: 40%;
+    }
+    .categoryitems{
+    display: none;
+    }
+
+    
+    .productrow h2{
+        font-size: 1.07rem;
+        font-weight: 700;
+    }
+    .productrow a{
+    font-weight: 500;
+    font-size: 1rem;
+    }
+
+    .Dairyproduct-container{
+    flex-wrap: wrap;
+    }
+    .productrow2nd{
+    flex-basis: 30%;
+    margin: 1%;
+    }
+    .productrow2nd img{
+    width: 100%;
+    }
+    .timer{
+    font-size: .5rem;
+    align-items: center;
+    gap: 3px;
+    }
+    .productname{
+    height: 15px;
+    }
+
+
+    /*    Shop by category    */
+
+
+    .categoryheading{
+        font-size: 1.05rem;
+        font-weight: 700;
+        padding: 16px 12px 12px 12px ;
+    }
+    .shopstore{
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 10px;
+        max-width: 600px;
+        padding: 12px;
+    }
+    .shopstore::-webkit-scrollbar{
+    display: none;
+    }
+    
+    .shopbystore{
+        border-radius: 12px;
+        flex-basis: 25%;
+        text-align: center;
+        font-size: .75rem;
+        font-weight: 500;
+    }
+    .toystore{
+        overflow: hidden;
+        width: 180px;
+        height: 72px;
+    }
+    .toystore img{
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+    .shopbystore div{
+        margin-top: 8px;
+    }
+
+    .footerbanner{
+        max-width: 1024px;
+        padding-top: 30px;
+    }
+    .lastbanner{
+        width: 100%;
+    }
+    .lastbanner img{
+        width: 100%;
+    }
+    .laundrydetergent{
+        max-width: 1024px;
+        background-color: #daf2fe;
+    }
+    .laundryproduct{
+        flex-basis: 25%;
+        text-align: center;
+        font-size: .75rem;
+        font-weight: 500;
+    }
+    .laundryproduct img{
+        width: 90%;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+    .text-laundry{
+        padding: 0 12px;
+    }
+    .mobile-footer{
+        max-width: 1024px;
+        padding-top: 22px;
+    }
+    .mobile-footer img{
+        width: 100%;
+    }
+    
+    .indiaslastminutes{
+        height: 40px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 10px;
+        color: #666;
+        margin-bottom: 10px;
+        border-top: 1px solid rgb(238, 238, 238);
+    }
+    
+    .shopstore{
+    max-width: 1024px;
+    }
+    .categoryheading{
+        display: none;
+    }
+    .navfooter{
+        display: none;
+    }
+
+}
+
+/*     Desktop    */
+
+@media(min-width:1025px){
+
+    .heading{
+        display: none;
+    }
+    .navlogin-icon{
+        display: none;
+    }
+    .hero-section-inmoblie{
+        display: none;
+    }
+    .hero-section-inmoblieandtab{
+        display: none;
+    }
+    .shopstore{
+        display: none;
+    }
+    .categoryheading{
+        display: none;
+    }
+    .footerbanner{
+        display: none;
+    }
+    .mobile-footer{
+        display: none;
+    }
+    .indiaslastminutes{
+        display: none;
+    }
+}
